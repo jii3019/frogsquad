@@ -3,8 +3,8 @@
   "short_name": "Frog Monthly",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#F59432",
-  "theme_color": "#F59432",
+  "background_color": "#EE3E3B",
+  "theme_color": "#EE3E3B",
   "icons": [
     {
       "src": "icon-192.png",
