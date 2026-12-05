@@ -1,2 +1,4 @@
 11/27 monthly count icon changed to the red clipboard frog (this file only triggers a Pages rebuild).
 11/27 3:06pm monthly icon files renamed -v2 for Firefox on Android.
+
+12/5 schedule/ launcher added (Frog Schedule).
