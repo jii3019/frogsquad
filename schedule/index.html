@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frog Schedule</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Frog Schedule">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#F06EA0">
+<meta name="robots" content="noindex">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  /* Frog Squad launcher: home-screen icon for Frog Schedule (owner 11/26/2026; built 12/5) */
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #F06EA0; font-family: -apple-system, system-ui, sans-serif; color: #1D4351; }
+  .card { background: #fff; border-radius: 22px; padding: 28px 24px; margin: 20px; max-width: 380px; text-align: center;
+          box-shadow: 0 6px 0 rgba(0,0,0,.12); }
+  img { width: 120px; height: 120px; border-radius: 26px; }
+  h1 { font-size: 28px; margin: 14px 0 6px; }
+  p { font-size: 16px; line-height: 1.45; margin: 8px 0; }
+  a.go { display: block; margin: 18px 0 8px; padding: 16px; border-radius: 14px; background: #EE3E3B; color: #fff;
+         font-weight: 800; font-size: 19px; text-decoration: none; }
+  .how { font-size: 14px; color: #555; text-align: left; }
+</style>
+</head>
+<body>
+<div class="card">
+  <img src="icon-512.png" alt="Frog Schedule">
+  <h1>Frog Schedule</h1>
+  <p>Schedule app (leads + owners): log in with your clock-in code.</p>
+  <a class="go" id="go" href="https://script.google.com/macros/s/AKfycbxiZnxIlhnRAG2OBiDXv5mWwJjxwWf9LVCkyPgTtEpEgrFc6_Oev2umIznolxNtJ_dvHA/exec">Open the schedule</a>
+  <div class="how" id="how">
+    <p><b>Put the frog on your home screen:</b></p>
+    <p>iPhone (Safari): tap the Share button, then <b>Add to Home Screen</b>.</p>
+    <p>Android (Chrome): tap the ⋮ menu, then <b>Add to Home screen</b>.</p>
+  </div>
+</div>
+<script>
+  // Opened from the home-screen frog: go straight to the app.
+  var standalone = window.navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+  if (standalone) { document.getElementById('how').style.display = 'none'; location.replace(document.getElementById('go').href); }
+</script>
+</body>
+</html>
